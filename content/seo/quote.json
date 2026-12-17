@@ -1,0 +1,28 @@
+{
+  "title": "Build a project quote — Kinetic",
+  "description": "Tell Kinetic what you need, get a rough estimate range and send your brief to the studio on WhatsApp. Five steps, no charge, no obligation.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5706015/pexels-photo-5706015.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Build a project quote — Kinetic",
+    "description": "Five short steps. Pick services, scope, timeline and budget. Get a rough estimate and send it to the studio on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Build a project quote — Kinetic",
+    "description": "Five short steps to a rough project estimate and a WhatsApp handoff."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0B0B0B\">",
+    "<meta name=\"theme-color\" content=\"#0B0B0B\" media=\"(prefers-color-scheme: dark)\">",
+    "<meta name=\"theme-color\" content=\"#F2F0EA\" media=\"(prefers-color-scheme: light)\">"
+  ]
+}

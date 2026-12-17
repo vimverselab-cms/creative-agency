@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#D4FF3F",
+    "primaryContrast": "#0B0B0B",
+    "background": "#F2F0EA",
+    "surface": "#FBF9F4",
+    "surfaceAlt": "#E9E6DD",
+    "text": "#0B0B0B",
+    "muted": "#5F5F57",
+    "border": "rgba(var(--line-rgb) / .16)"
+  },
+  "fonts": {
+    "heading": "'Syne', 'ui-sans-serif', sans-serif",
+    "body": "'Inter', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

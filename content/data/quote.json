@@ -1,0 +1,442 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "link2": {
+    "text": "Work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Project quote",
+  "text2": "Tell us what",
+  "text3": "needs to move.",
+  "text4": "Five short steps. You get a rough range as you go, then send the brief straight to our WhatsApp. No account, no charge, no obligation.",
+  "text5": "About 2 minutes",
+  "text6": "Draft stays in your browser",
+  "text7": "Services",
+  "text8": "Details",
+  "text9": "Timeline",
+  "text10": "About you",
+  "text11": "Review",
+  "text12": "Step 1 of 5: Services",
+  "text13": "Step 01 — Services",
+  "text14": "What do you need?",
+  "text15": "Pick everything that applies. Most projects mix two or three. If you are not sure, pick the closest thing and we will sort it out on the call.",
+  "text16": "Dismiss",
+  "text17": "Not listed here?",
+  "link9": {
+    "text": "Ask us on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "and we will add it to the brief.",
+  "text19": "Step 02 — Project details",
+  "text20": "Give it some shape.",
+  "text21": "A rough answer is fine. This helps us put the right team and timeline around the work.",
+  "text22": "Type of project",
+  "text23": "Approximate pages",
+  "text24": "Count the key pages or screens, not every state.",
+  "text25": "If you do not know yet, estimate. We scope the real number together after the first call.",
+  "text26": "Add-ons",
+  "text27": "optional",
+  "text28": "Is your content ready?",
+  "text29": "Step 03 — Timeline & budget",
+  "text30": "How fast, and how much?",
+  "text31": "Honest answers here save a round of emails. We will tell you if the date or the budget does not fit the scope.",
+  "text32": "Timeline",
+  "text33": "Set the range you have in mind",
+  "text34": "Lower",
+  "text35": "Upper",
+  "text36": "Your budget is not published or shared. It only tells us which scope to propose.",
+  "text37": "Step 04 — About you",
+  "text38": "Who are we talking to?",
+  "text39": "Only used to reply to this brief. It is not a newsletter signup and we do not pass it on.",
+  "text40": "Saved contacts",
+  "text41": "in this browser. Pick one to fill the form.",
+  "text42": "Clear all",
+  "text43": "Full name",
+  "text44": "required",
+  "text45": "Please add your name.",
+  "text46": "Company",
+  "text47": "optional",
+  "text48": "Please check the company name.",
+  "text49": "Phone (Bangladesh)",
+  "text50": "required",
+  "text51": "Enter a valid Bangladeshi mobile number.",
+  "text52": "Email",
+  "text53": "optional",
+  "text54": "Enter a valid email address.",
+  "text55": "Website",
+  "text56": "optional",
+  "text57": "Enter a full website address.",
+  "text58": "Save these details for next time. They stay in this browser only.",
+  "text59": "Step 05 — Review",
+  "text60": "Your brief, in short.",
+  "text61": "Check the details, then send them to WhatsApp. Nothing is submitted until you press send there.",
+  "text62": "Services",
+  "text63": "Edit",
+  "text64": "Project & scope",
+  "text65": "Edit",
+  "text66": "Timeline & budget",
+  "text67": "Edit",
+  "text68": "Budget:",
+  "text69": "About you",
+  "text70": "Edit",
+  "text71": "Preview the WhatsApp message",
+  "text72": "I agree to the",
+  "link10": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": "_blank",
+    "rel": null,
+    "title": null
+  },
+  "text73": "and the",
+  "link11": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": "_blank",
+    "rel": null,
+    "title": null
+  },
+  "text74": "Send on WhatsApp",
+  "text75": "Nothing is charged or published here. This opens WhatsApp with your brief; the studio confirms scope and price manually. See",
+  "link12": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": "_blank",
+    "rel": null,
+    "title": null
+  },
+  "text76": "and",
+  "link13": {
+    "text": "privacy",
+    "href": "/policy#privacy",
+    "target": "_blank",
+    "rel": null,
+    "title": null
+  },
+  "text77": "Back",
+  "text78": "Auto-saved in this browser",
+  "text79": "Continue",
+  "text80": "Your estimate",
+  "text81": "Project",
+  "text82": "Not chosen",
+  "text83": "Scope",
+  "text84": "Timeline",
+  "text85": "Not chosen",
+  "text86": "Budget",
+  "text87": "Estimate only",
+  "text88": "Add a service",
+  "text89": "Based on our starting prices and the options you choose. The final quote follows a 30-minute call.",
+  "text90": "Your details stay in this browser and go only to the studio on WhatsApp. No charge is made here.",
+  "text91": "Draft saves as you type",
+  "link14": {
+    "text": "How we handle briefs and data",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text92": "Your brief is ready.",
+  "text93": "We opened WhatsApp in a new tab with everything filled in. Press send there and the studio will reply within one working day. Your reference is",
+  "link15": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link16": {
+    "text": "Continue",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text94": "Your last 20 quote requests are kept in this browser only. We do not publish or charge anything here.",
+  "text95": "Free 30-minute project audit",
+  "text96": "Bring us the messy brief.",
+  "text97": "We will tell you what we would do first, what we would skip, and whether we are the right studio for it. No deck required.",
+  "text98": "Get a free project audit on WhatsApp",
+  "link17": {
+    "text": "Email us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text99": "01",
+  "text100": "Send the brief",
+  "text101": "02",
+  "text102": "30-minute call",
+  "text103": "03",
+  "text104": "Proposal in 3 days",
+  "text105": "04",
+  "text106": "We start",
+  "image3": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text107": "An independent creative and digital studio in Dhaka. We make brands move — and then we make sure they are measured.",
+  "text108": "Studio",
+  "link18": {
+    "text": "Selected work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "The team",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Careers",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text109": "Services",
+  "text110": "Contact",
+  "link24": {
+    "text": "Email the studio",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text111": "WhatsApp — fastest",
+  "text112": "Phone",
+  "text113": "Call the studio",
+  "text114": "Phone",
+  "text115": "Studio",
+  "text116": "Address",
+  "text117": "Opening hours",
+  "text118": "Hours",
+  "text119": "KINETIC",
+  "text120": "2026",
+  "text121": "Kinetic Studio Ltd.",
+  "text122": "All rights reserved.",
+  "text123": "40%",
+  "text124": "deposit",
+  "text125": "Fixed scope",
+  "text126": "NDA friendly",
+  "text127": "bKash / bank",
+  "text128": "Invoice / card",
+  "link25": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Refunds & cancellation",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Delivery & booking",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "All policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image4": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image5": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text129": "Menu",
+  "text130": "01",
+  "text131": "Work",
+  "text132": "02",
+  "text133": "Services",
+  "text134": "03",
+  "text135": "Process",
+  "text136": "04",
+  "text137": "Studio",
+  "text138": "05",
+  "text139": "Pricing",
+  "text140": "06",
+  "text141": "Contact",
+  "link31": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Email",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

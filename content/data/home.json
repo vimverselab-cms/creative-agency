@@ -1,0 +1,470 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "link2": {
+    "text": "Work",
+    "href": "#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Services",
+    "href": "#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Studio",
+    "href": "#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Pricing",
+    "href": "#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Independent creative studio — Dhaka",
+  "text2": "M",
+  "text3": "A",
+  "text4": "K",
+  "text5": "E",
+  "text6": "I",
+  "text7": "T",
+  "text8": "M",
+  "text9": "O",
+  "text10": "V",
+  "text11": "E",
+  "text12": "Kinetic is an independent creative and digital studio. We build brands, websites and campaigns for companies that refuse to stand still.",
+  "link9": {
+    "text": "Start a project",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "See the work",
+    "href": "#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text13": "Open for Q1 2027",
+  "text14": "Brand",
+  "image3": {
+    "src": "https://images.pexels.com/photos/5706015/pexels-photo-5706015.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "alt": "Nokshi brand stationery",
+    "title": null,
+    "width": 600,
+    "height": 800,
+    "loading": "eager"
+  },
+  "image4": {
+    "src": "https://images.pexels.com/photos/36747234/pexels-photo-36747234.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "alt": "Lumen Health app interface",
+    "title": null,
+    "width": 600,
+    "height": 480,
+    "loading": "eager"
+  },
+  "text15": "Lumen Health · App",
+  "image5": {
+    "src": "https://images.pexels.com/photos/1117132/pexels-photo-1117132.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "alt": "Chawk Bazar Coffee film set",
+    "title": null,
+    "width": 500,
+    "height": 600,
+    "loading": "eager"
+  },
+  "text16": "5,400+ creative hours this year",
+  "link11": {
+    "text": "Scroll to explore",
+    "href": "#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "23.8103° N, 90.4125° E · Dhaka",
+  "text18": "The studio",
+  "text19": "Dhaka · Est. 2017",
+  "text20": "A studio of six. No account layer, no hand-offs, no decks that solve nothing.",
+  "text21": "Strategy in the head.",
+  "text22": "Craft in the hands.",
+  "text23": "Speed in the legs.",
+  "text24": "We are a small, senior team of strategists, designers, developers and filmmakers. We take on a handful of projects at a time so the people who pitch the work are the people who make it.",
+  "text25": "Capabilities",
+  "text26": "Six ways to",
+  "text27": "make it move.",
+  "text28": "One team, one plan. Most clients start with a brand or a website and end up with both — plus the film and the content to launch them.",
+  "text29": "6",
+  "text30": "disciplines · one studio",
+  "text31": "Every engagement starts with a fixed scope and a named team.",
+  "link12": {
+    "text": "Build a quote in 2 minutes",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "Selected work",
+  "text33": "Proof, not",
+  "text34": "promises.",
+  "text35": "Seven recent launches across brand, product and film. Drag the rail on mobile, scroll through it on desktop.",
+  "text36": "7 projects",
+  "text37": "2024–2026",
+  "text38": "No projects in this discipline yet.",
+  "text39": "We are working on a few things we cannot show yet. Try another filter, or ask us privately.",
+  "text40": "Show all work",
+  "link13": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Scroll to explore",
+  "text42": "01 / 07",
+  "text43": "How we work",
+  "text44": "Five steps.",
+  "text45": "No black boxes.",
+  "text46": "A process built for decisions, not for billable hours. You always know what is happening this week and what you owe us.",
+  "text47": "Fixed scope before we start",
+  "text48": "Weekly staging link",
+  "text49": "Named team, no hand-offs",
+  "text50": "The people",
+  "text51": "Small team.",
+  "text52": "Very short meetings.",
+  "text53": "A six-person team in a Banani studio. The person you meet in the pitch is the person who does the work — and the one who answers the phone at launch.",
+  "link14": {
+    "text": "Work with us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text54": "Life at Kinetic",
+  "text55": "We keep the team",
+  "text56": "and the work honest.",
+  "text57": "No timesheets for the sake of it. No pitching work we cannot make. We share one studio playlist, one long table, and one rule: show the work early, even when it is ugly.",
+  "text58": "Direct access to the people doing the work.",
+  "text59": "Two strong directions, not twenty maybes.",
+  "text60": "We write our own copy and build our own prototypes.",
+  "text61": "We measure what shipped, not what was presented.",
+  "text62": "Pricing",
+  "text63": "Good work,",
+  "text64": "clearly priced.",
+  "text65": "Three ways in. Prices are starting points, not surprises. Every proposal lists scope, team, dates and what is excluded.",
+  "text66": "One-off project",
+  "text67": "Monthly retainer",
+  "text68": "Prices exclude VAT. Projects are split 40% to start, 30% at design sign-off, 30% at launch.",
+  "text69": "Need something else?",
+  "link15": {
+    "text": "Build your own estimate",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text70": "Client words",
+  "text71": "They said it",
+  "text72": "better than us.",
+  "text73": "No stock photos, no invented logos. These are people we have shipped with.",
+  "text74": "Recognition",
+  "text75": "Awards & features",
+  "text76": "Nice to have on the shelf. Better when it helps the work travel.",
+  "text77": "Questions",
+  "text78": "The things",
+  "text79": "you ask first.",
+  "text80": "Still curious? Send a voice note on WhatsApp. We answer those faster than email.",
+  "text81": "Ask on WhatsApp",
+  "text82": "Start something",
+  "text83": "Let's make",
+  "text84": "it",
+  "text85": "move.",
+  "text86": "Send us the messy brief, the half-finished deck or the voice note you recorded at 1am. We will reply within one working day with honest next steps.",
+  "link16": {
+    "text": "Build a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text87": "WhatsApp us",
+  "text88": "Email",
+  "text89": "Phone",
+  "text90": "Studio",
+  "text91": "Hours",
+  "text92": "Free 30-minute project audit",
+  "text93": "Bring us the messy brief.",
+  "text94": "We will tell you what we would do first, what we would skip, and whether we are the right studio for it. No deck required.",
+  "text95": "Get a free project audit on WhatsApp",
+  "link17": {
+    "text": "Email us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text96": "01",
+  "text97": "Send the brief",
+  "text98": "02",
+  "text99": "30-minute call",
+  "text100": "03",
+  "text101": "Proposal in 3 days",
+  "text102": "04",
+  "text103": "We start",
+  "image6": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text104": "An independent creative and digital studio in Dhaka. We make brands move — and then we make sure they are measured.",
+  "text105": "Studio",
+  "link18": {
+    "text": "Selected work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "The team",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Careers",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text106": "Services",
+  "text107": "Contact",
+  "link24": {
+    "text": "Email the studio",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text108": "WhatsApp — fastest",
+  "text109": "Phone",
+  "text110": "Call the studio",
+  "text111": "Phone",
+  "text112": "Studio",
+  "text113": "Address",
+  "text114": "Opening hours",
+  "text115": "Hours",
+  "text116": "KINETIC",
+  "text117": "2026",
+  "text118": "Kinetic Studio Ltd.",
+  "text119": "All rights reserved.",
+  "text120": "40%",
+  "text121": "deposit",
+  "text122": "Fixed scope",
+  "text123": "NDA friendly",
+  "text124": "bKash / bank",
+  "text125": "Invoice / card",
+  "link25": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Refunds & cancellation",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Delivery & booking",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "All policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image7": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image8": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text126": "Menu",
+  "text127": "01",
+  "text128": "Work",
+  "text129": "02",
+  "text130": "Services",
+  "text131": "03",
+  "text132": "Process",
+  "text133": "04",
+  "text134": "Studio",
+  "text135": "05",
+  "text136": "Pricing",
+  "text137": "06",
+  "text138": "Contact",
+  "link32": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Email",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

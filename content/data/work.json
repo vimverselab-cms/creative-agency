@@ -1,0 +1,358 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "link2": {
+    "text": "Work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image3": {
+    "src": "/assets/img/fallback.svg",
+    "alt": "",
+    "title": null,
+    "width": 1600,
+    "height": 1200,
+    "loading": "eager"
+  },
+  "text1": "Case study",
+  "text2": "Case study",
+  "link9": {
+    "text": "All selected work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Kinetic · Case study",
+  "text4": "Challenge & solution",
+  "text5": "A closer look",
+  "text6": "at the problem.",
+  "text7": "The work",
+  "text8": "Selected frames.",
+  "text9": "Something similar?",
+  "text10": "Tell us what you are trying to move.",
+  "link10": {
+    "text": "Start a project",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Keep looking",
+  "text12": "Recently viewed.",
+  "link11": {
+    "text": "All selected work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text13": "404",
+  "text14": "404",
+  "text15": "This case study has moved.",
+  "text16": "The link may be old, or the project is not public yet. Browse the work that is out in the world.",
+  "link12": {
+    "text": "Back to selected work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "Free 30-minute project audit",
+  "text18": "Bring us the messy brief.",
+  "text19": "We will tell you what we would do first, what we would skip, and whether we are the right studio for it. No deck required.",
+  "text20": "Get a free project audit on WhatsApp",
+  "link14": {
+    "text": "Email us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text21": "01",
+  "text22": "Send the brief",
+  "text23": "02",
+  "text24": "30-minute call",
+  "text25": "03",
+  "text26": "Proposal in 3 days",
+  "text27": "04",
+  "text28": "We start",
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text29": "An independent creative and digital studio in Dhaka. We make brands move — and then we make sure they are measured.",
+  "text30": "Studio",
+  "link15": {
+    "text": "Selected work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "The team",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Careers",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text31": "Services",
+  "text32": "Contact",
+  "link21": {
+    "text": "Email the studio",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text33": "WhatsApp — fastest",
+  "text34": "Phone",
+  "text35": "Call the studio",
+  "text36": "Phone",
+  "text37": "Studio",
+  "text38": "Address",
+  "text39": "Opening hours",
+  "text40": "Hours",
+  "text41": "KINETIC",
+  "text42": "2026",
+  "text43": "Kinetic Studio Ltd.",
+  "text44": "All rights reserved.",
+  "text45": "40%",
+  "text46": "deposit",
+  "text47": "Fixed scope",
+  "text48": "NDA friendly",
+  "text49": "bKash / bank",
+  "text50": "Invoice / card",
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Refunds & cancellation",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Delivery & booking",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "All policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Start a project",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image5": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "image6": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Kinetic",
+    "title": null,
+    "width": 180,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text51": "Menu",
+  "text52": "01",
+  "text53": "Work",
+  "text54": "02",
+  "text55": "Services",
+  "text56": "03",
+  "text57": "Process",
+  "text58": "04",
+  "text59": "Studio",
+  "text60": "05",
+  "text61": "Pricing",
+  "text62": "06",
+  "text63": "Contact",
+  "link29": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Email",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

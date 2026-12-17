@@ -1,0 +1,10 @@
+{
+  "siteName": "Kinetic",
+  "titleTemplate": "%s · Kinetic",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Kinetic",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

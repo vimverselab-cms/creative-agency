@@ -1,0 +1,34 @@
+{
+  "title": "Kinetic — Creative & digital studio in Dhaka",
+  "description": "Kinetic is an independent creative and digital studio in Dhaka. Branding, web design, app development, social content, film and SEO for brands that refuse to stand still.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5706015/pexels-photo-5706015.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Kinetic — We make brands move",
+    "description": "Independent creative and digital studio in Dhaka. Branding, websites, apps, film and growth for ambitious teams.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Kinetic — We make brands move",
+    "description": "Independent creative and digital studio in Dhaka. Branding, websites, apps, film and growth."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Kinetic Studio",
+    "url": "https://kinetic.studio/",
+    "description": "Independent creative and digital studio in Dhaka."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0B0B0B\">",
+    "<meta name=\"theme-color\" content=\"#0B0B0B\" media=\"(prefers-color-scheme: dark)\">",
+    "<meta name=\"theme-color\" content=\"#F2F0EA\" media=\"(prefers-color-scheme: light)\">"
+  ]
+}

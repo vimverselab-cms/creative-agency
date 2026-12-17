@@ -1,0 +1,28 @@
+{
+  "title": "Policies — Privacy, terms, refunds & delivery | Kinetic",
+  "description": "Kinetic Studio policies: privacy and data, terms of service, refunds and cancellation, and project delivery and booking. Written in plain language.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5706015/pexels-photo-5706015.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Kinetic Studio",
+    "description": "Privacy, terms, refunds and delivery policies for Kinetic, a creative and digital studio in Dhaka.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Policies — Kinetic Studio",
+    "description": "Privacy, terms, refunds and delivery policies in plain language."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0B0B0B\">",
+    "<meta name=\"theme-color\" content=\"#0B0B0B\" media=\"(prefers-color-scheme: dark)\">",
+    "<meta name=\"theme-color\" content=\"#F2F0EA\" media=\"(prefers-color-scheme: light)\">"
+  ]
+}
